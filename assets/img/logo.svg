@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Salfar Labs">
+  <defs>
+    <radialGradient id="s" cx="0.32" cy="0.3" r="0.6"><stop offset="0" stop-color="#fff" stop-opacity=".7"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#221a5c"/>
+  <path d="M20 12v30a12 12 0 0 0 24 0V12" fill="rgba(255,255,255,.08)" stroke="rgba(255,255,255,.55)" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="32" cy="43" r="8" fill="#3a6ff8"/><circle cx="32" cy="43" r="8" fill="url(#s)"/>
+  <circle cx="32" cy="27" r="8" fill="#ff4d5e"/><circle cx="32" cy="27" r="8" fill="url(#s)"/>
+  <path d="M49 9l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#ffb703"/>
+</svg>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hue Stack: Color Sort Puzzle · Salfar Labs</title>
+<meta name="description" content="Hue Stack is a calm colour-sorting puzzle for Android. No timers, unlimited undo, plays offline. Try a mini level in your browser.">
+<meta name="theme-color" content="#110c2b">
+<meta property="og:title" content="Hue Stack: Color Sort Puzzle">
+<meta property="og:description" content="A calm colour-sorting puzzle for Android. Try a mini level in your browser.">
+<meta property="og:image" content="https://farrukhtahir5.github.io/salfarlabs/assets/img/hue-stack-feature.jpg">
+<link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+  @media (max-width: 560px) {
+    .vial { width: 44px; height: 168px; border-radius: 0 0 24px 24px; }
+    .vial .b { width: 34px; height: 34px; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/img/logo.svg" alt="" width="36" height="36">Salfar Labs</a>
+    <nav class="nav" aria-label="Main">
+      <a href="./#apps">Apps</a>
+      <a href="support.html">Support</a>
+      <a href="./#contact" class="hide-sm">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="app-hero">
+    <div class="wrap">
+      <div class="app-head">
+        <img src="assets/img/hue-stack-icon.png" alt="Hue Stack icon" width="96" height="96">
+        <div>
+          <h1>Hue Stack</h1>
+          <p>Color Sort Puzzle</p>
+        </div>
+      </div>
+      <div class="pills"><span class="pill">Puzzle</span><span class="pill">Free</span><span class="pill">Offline</span><span class="pill pill-gold">Coming soon to Google Play</span></div>
+      <p class="lead">A calm, satisfying colour-sorting puzzle that trains your brain without stressing you out. Perfect for a quick break, a commute, or winding down before sleep.</p>
+      <div class="banner" style="margin-top:30px"><img src="assets/img/hue-stack-feature.jpg" alt="Seven glass vials holding red, yellow, blue, green, orange, teal and pink balls" width="1024" height="500"></div>
+    </div>
+  </section>
+
+  <section id="play" style="padding-top:0">
+    <div class="narrow">
+      <div class="card demo">
+        <p class="eyebrow">Try it here</p>
+        <h2>Sort the colours</h2>
+        <p class="muted" style="margin:0">Tap a vial to pick up the top colour, then tap another to pour. You can pour onto the same colour or into an empty vial.</p>
+        <div class="vials" id="vials" role="group" aria-label="Puzzle vials"></div>
+        <p class="demo-status" id="status" aria-live="polite"></p>
+        <div class="btn-row" style="justify-content:center;margin-top:12px">
+          <button class="btn btn-ghost" id="undo" type="button">Undo</button>
+          <button class="btn btn-ghost" id="restart" type="button">Restart</button>
+          <button class="btn btn-gold" id="next" type="button">Next level</button>
+        </div>
+        <noscript><p class="muted">The mini level needs JavaScript. The full game is coming to Google Play.</p></noscript>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <h2>What's inside</h2>
+      <ul class="features" style="margin-top:24px">
+        <li class="card"><span class="dot" style="--c:var(--red)"></span><span>Endless levels, each one checked to be solvable</span></li>
+        <li class="card"><span class="dot" style="--c:var(--yellow)"></span><span>Starts easy and slowly gets harder, up to 12 colours</span></li>
+        <li class="card"><span class="dot" style="--c:var(--blue)"></span><span>Unlimited undo, no timers, no pressure</span></li>
+        <li class="card"><span class="dot" style="--c:var(--green)"></span><span>Stuck? Use a hint or add an extra vial</span></li>
+        <li class="card"><span class="dot" style="--c:var(--teal)"></span><span>Plays fully offline, great for travel</span></li>
+        <li class="card"><span class="dot" style="--c:var(--pink)"></span><span>Light download that runs smoothly on older phones</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="narrow">
+      <div class="card honest">
+        <h2 style="font-size:1.6rem">The honest details</h2>
+        <dl>
+          <dt>Price</dt><dd>Free to play. No in-app purchases.</dd>
+          <dt>Ads</dt><dd>A banner ad, a full-screen ad every few levels, and optional rewarded ads you choose to watch. Ads are served by Google AdMob.</dd>
+          <dt>Your data</dt><dd>No account, no sign-in. Progress and settings stay on your phone.</dd>
+          <dt>Ad choices</dt><dd>In the EEA, UK and Switzerland the game asks before showing personalised ads. Change it any time in Settings → Privacy &amp; ad choices.</dd>
+          <dt>Age</dt><dd>Not directed at children under 13.</dd>
+        </dl>
+        <p style="margin:22px 0 0"><a href="hue-stack-privacy.html">Read the full privacy policy</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <strong class="display" style="color:var(--text)">Salfar Labs</strong><br>
+      © 2026 Salfar Labs. This site uses no cookies, analytics or trackers.
+    </div>
+    <nav aria-label="Footer">
+      <a href="./">Home</a>
+      <a href="deep-dig.html">Deep Dig</a>
+      <a href="support.html">Support</a>
+      <a href="hue-stack-privacy.html">Hue Stack privacy</a>
+      <a href="mailto:farrukhtahir5@gmail.com">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+// Mini Hue Stack level. Every level below is checked to be solvable.
+// Each vial is listed bottom to top.
+(function () {
+  var COLORS = { R: "#ff4d5e", Y: "#ffe14d", B: "#3a6ff8", G: "#7be35a", P: "#f15bb5" };
+  var NAMES = { R: "red", Y: "yellow", B: "blue", G: "green", P: "pink" };
+  var LEVELS = [
+    ["RRBR", "YBBY", "YYRB", "", ""],
+    ["RRGR", "BGBB", "YYYB", "YGRG", "", ""],
+    ["RPRP", "YGBB", "YGYY", "GPGB", "PRBR", "", ""]
+  ];
+  var CAP = 4;
+  var level = 0, vials, sel = null, history = [], moves = 0;
+  var box = document.getElementById("vials");
+  var status = document.getElementById("status");
+
+  function load(i) {
+    level = i; vials = LEVELS[i].map(function (v) { return v.split(""); });
+    sel = null; history = []; moves = 0;
+    status.className = "demo-status";
+    status.textContent = "Level " + (i + 1) + " of " + LEVELS.length;
+    render();
+  }
+
+  function topRun(v) {
+    var n = 0, c = v[v.length - 1];
+    for (var k = v.length - 1; k >= 0 && v[k] === c; k--) n++;
+    return n;
+  }
+
+  function solved() {
+    return vials.every(function (v) {
+      return v.length === 0 || (v.length === CAP && v.every(function (c) { return c === v[0]; }));
+    });
+  }
+
+  function pour(a, b) {
+    var from = vials[a], to = vials[b];
+    if (!from.length || to.length === CAP) return false;
+    var c = from[from.length - 1];
+    if (to.length && to[to.length - 1] !== c) return false;
+    history.push(vials.map(function (v) { return v.slice(); }));
+    var n = Math.min(topRun(from), CAP - to.length);
+    for (var k = 0; k < n; k++) to.push(from.pop());
+    moves++;
+    return true;
+  }
+
+  function render() {
+    box.innerHTML = "";
+    vials.forEach(function (v, i) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "vial" + (sel === i ? " sel" : "") +
+        (v.length === CAP && v.every(function (c) { return c === v[0]; }) ? " done" : "");
+      b.setAttribute("aria-pressed", sel === i ? "true" : "false");
+      b.setAttribute("aria-label", "Vial " + (i + 1) + ": " +
+        (v.length ? v.map(function (c) { return NAMES[c]; }).join(", ") + " (bottom to top)" : "empty"));
+      v.forEach(function (c) {
+        var ball = document.createElement("span");
+        ball.className = "b"; ball.style.setProperty("--c", COLORS[c]);
+        b.appendChild(ball);
+      });
+      b.addEventListener("click", function () { tap(i); });
+      box.appendChild(b);
+    });
+  }
+
+  function tap(i) {
+    if (solved()) return;
+    if (sel === null) {
+      if (vials[i].length) sel = i;
+    } else if (sel === i) {
+      sel = null;
+    } else {
+      if (!pour(sel, i)) { status.textContent = "That colour can't go there. Try another vial."; }
+      else { status.textContent = "Moves: " + moves; }
+      sel = null;
+      if (solved()) {
+        status.className = "demo-status win";
+        status.textContent = level < LEVELS.length - 1
+          ? "Sorted in " + moves + " moves! Ready for the next one?"
+          : "All " + LEVELS.length + " levels sorted! The full game has endless more.";
+      }
+    }
+    render();
+    var again = box.children[i]; if (again) again.focus();
+  }
+
+  document.getElementById("undo").addEventListener("click", function () {
+    if (!history.length) return;
+    vials = history.pop(); moves = Math.max(0, moves - 1); sel = null;
+    status.className = "demo-status"; status.textContent = "Moves: " + moves; render();
+  });
+  document.getElementById("restart").addEventListener("click", function () { load(level); });
+  document.getElementById("next").addEventListener("click", function () { load((level + 1) % LEVELS.length); });
+
+  load(0);
+})();
+</script>
+</body>
+</html>
