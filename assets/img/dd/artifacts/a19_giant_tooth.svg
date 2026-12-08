@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<defs>
+<radialGradient id="r1" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#7C8DB5" stop-opacity="0.22"/>
+<stop offset="0.45" stop-color="#7C8DB5" stop-opacity="0.099"/>
+<stop offset="1" stop-color="#7C8DB5" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="r2" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#05030F"/>
+<stop offset="0.6" stop-color="#05030F" stop-opacity="0.8"/>
+<stop offset="1" stop-color="#05030F" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="l3" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#FFFFF6"/>
+<stop offset="0.5" stop-color="#EFE2C4"/>
+<stop offset="1" stop-color="#B89E7C"/>
+</linearGradient>
+<clipPath id="c4">
+<path d="M38 36C34 22 46 14 56 22C60 26 68 26 72 22C82 14 98 22 94 38C98 58 88 88 56 114C62 90 44 64 38 36Z"/>
+</clipPath>
+</defs>
+<circle cx="64" cy="64" r="54.0" fill="url(#r1)"/>
+<ellipse cx="62" cy="115" rx="26" ry="5" fill="url(#r2)" opacity="0.5"/>
+<path d="M38 36C34 22 46 14 56 22C60 26 68 26 72 22C82 14 98 22 94 38C98 58 88 88 56 114C62 90 44 64 38 36Z" fill="url(#l3)"/>
+<g clip-path="url(#c4)">
+<path d="M28 10H104V44C92 34 84 44 74 38C66 34 60 44 52 40C46 38 42 42 36 46Z" fill="#C89A6E" opacity="0.9"/>
+<path d="M36 46C42 42 46 38 52 40C60 44 66 34 74 38C84 44 92 34 104 44" fill="none" stroke="#8A5E40" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+<path d="M84 20C100 30 98 70 60 110C82 84 88 50 84 20Z" fill="#8A6A50" opacity="0.35"/>
+<path d="M49 52C52 68 58 80 60 96" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+<path d="M44 30C44 26 47 23 50 23" fill="none" stroke="#FFE8C8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+</g>
+<path d="M38 36C34 22 46 14 56 22C60 26 68 26 72 22C82 14 98 22 94 38C98 58 88 88 56 114C62 90 44 64 38 36Z" fill="none" stroke="#1A1030" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M72 42L68 54L74 62L71 70" fill="none" stroke="#8A6A50" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M88 62L84 64M85 72L81 74M80 82L76 83M74 91L70 92" fill="none" stroke="#8A6A50" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+</svg>

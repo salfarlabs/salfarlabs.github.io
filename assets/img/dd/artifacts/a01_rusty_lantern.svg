@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<defs>
+<linearGradient id="l1" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#E8A266"/>
+<stop offset="0.5" stop-color="#B5623A"/>
+<stop offset="1" stop-color="#6E3528"/>
+</linearGradient>
+<radialGradient id="r2" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#7C8DB5" stop-opacity="0.22"/>
+<stop offset="0.45" stop-color="#7C8DB5" stop-opacity="0.099"/>
+<stop offset="1" stop-color="#7C8DB5" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="r3" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#05030F"/>
+<stop offset="0.6" stop-color="#05030F" stop-opacity="0.8"/>
+<stop offset="1" stop-color="#05030F" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="r4" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#FFB84A" stop-opacity="0.55"/>
+<stop offset="0.45" stop-color="#FFB84A" stop-opacity="0.24750000000000003"/>
+<stop offset="1" stop-color="#FFB84A" stop-opacity="0"/>
+</radialGradient>
+<clipPath id="c5">
+<path d="M42 46L50 30H78L86 46Z"/>
+</clipPath>
+<radialGradient id="r6" cx="0.5" cy="0.55" r="0.62">
+<stop offset="0" stop-color="#FFFDE8"/>
+<stop offset="0.3" stop-color="#FFE682"/>
+<stop offset="0.7" stop-color="#FFAE3C"/>
+<stop offset="1" stop-color="#E26E28"/>
+</radialGradient>
+<clipPath id="c7">
+<path d="M46 46H82C89 60 89 76 82 90H46C39 76 39 60 46 46Z"/>
+</clipPath>
+<clipPath id="c8">
+<path d="M40 90H88L95 107H33Z"/>
+</clipPath>
+</defs>
+<circle cx="64" cy="64" r="54.0" fill="url(#r2)"/>
+<ellipse cx="64" cy="113" rx="32" ry="6" fill="url(#r3)" opacity="0.5"/>
+<path d="M45 46C30 6 98 6 83 46" fill="none" stroke="#1A1030" stroke-width="9.600000000000001" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M45 46C30 6 98 6 83 46" fill="none" stroke="#9A5A38" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M45 46C30 6 98 6 83 46" fill="none" stroke="#E8A266" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" transform=" translate(-0.80 -0.80)"/>
+<circle cx="64" cy="68" r="40" fill="url(#r4)"/>
+<rect x="57" y="19" width="14" height="11" rx="3" ry="3" fill="url(#l1)" stroke="#1A1030" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M42 46L50 30H78L86 46Z" fill="url(#l1)"/>
+<g clip-path="url(#c5)">
+<path d="M44 46L51 32H61L55 46Z" fill="#FFD9AE" opacity="0.55"/>
+<path d="M74 30H80L88 46H78Z" fill="#4A2020" opacity="0.35"/>
+</g>
+<path d="M42 46L50 30H78L86 46Z" fill="none" stroke="#1A1030" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M46 46H82C89 60 89 76 82 90H46C39 76 39 60 46 46Z" fill="url(#r6)"/>
+<g clip-path="url(#c7)">
+<path d="M64 52C75 64 72 78 64 80C56 78 53 64 64 52Z" fill="#FF9A2E" opacity="0.9"/>
+<path d="M64 59C70 67 68 76 64 77C60 76 58 67 64 59Z" fill="#FFFBE0"/>
+<path d="M50 54C46 63 46 73 50 82" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+<path d="M76 46H84V90H76C82 76 82 60 76 46Z" fill="#B8481E" opacity="0.35"/>
+</g>
+<path d="M46 46H82C89 60 89 76 82 90H46C39 76 39 60 46 46Z" fill="none" stroke="#1A1030" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M42 68Q64 73 86 68" fill="none" stroke="#1A1030" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M57 46C54 60 54 76 57 90" fill="none" stroke="#1A1030" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+<path d="M71 46C74 60 74 76 71 90" fill="none" stroke="#1A1030" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+<path d="M40 90H88L95 107H33Z" fill="url(#l1)"/>
+<g clip-path="url(#c8)">
+<path d="M42 90H54L49 107H35Z" fill="#FFD9AE" opacity="0.5"/>
+<path d="M78 90H88L95 107H82Z" fill="#4A2020" opacity="0.35"/>
+<path d="M33 100H95V107H33Z" fill="#4A2020" opacity="0.3"/>
+</g>
+<path d="M40 90H88L95 107H33Z" fill="none" stroke="#1A1030" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="52" cy="100" r="3.2" fill="#5E2E22" opacity="0.6"/>
+<circle cx="70" cy="97" r="2.2" fill="#5E2E22" opacity="0.6"/>
+<circle cx="74" cy="40" r="2.4" fill="#5E2E22" opacity="0.6"/>
+<path d="M60 99C63 96 68 98 67 102C65 105 60 103 60 99Z" fill="#5FC2A8" opacity="0.75"/>
+<circle cx="52" cy="37" r="2.6" fill="#5FC2A8" opacity="0.75"/>
+</svg>

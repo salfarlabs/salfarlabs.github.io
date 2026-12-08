@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Deep Dig — Privacy Policy</title>
-<meta name="theme-color" content="#110c2b">
+<meta name="theme-color" content="#0e0a26">
 <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/site.css">
 </head>
@@ -13,10 +13,14 @@
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="./"><img src="assets/img/logo.svg" alt="" width="36" height="36">Salfar Labs</a>
-    <nav class="nav" aria-label="Main">
+    <a class="brand" href="./"><img src="assets/img/logo.svg" alt="" width="38" height="38">Salfar Labs</a>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="./#apps">Apps</a>
+      <a href="hue-stack.html">Hue Stack</a>
       <a href="deep-dig.html">Deep Dig</a>
       <a href="support.html">Support</a>
+      <a href="./#contact" class="nav-cta">Say hello</a>
     </nav>
   </div>
 </header>
@@ -49,7 +53,7 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <div>© 2026 Salfar Labs</div>
+    <div>© <span id="year">2026</span> Salfar Labs. This site uses no cookies, analytics or trackers.</div>
     <nav aria-label="Footer">
       <a href="./">Home</a>
       <a href="deep-dig.html">Deep Dig</a>
@@ -58,5 +62,6 @@
     </nav>
   </div>
 </footer>
+<script src="assets/js/site.js"></script>
 </body>
 </html>

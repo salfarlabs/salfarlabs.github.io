@@ -4,10 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Deep Dig: Idle Mine &amp; Museum · Salfar Labs</title>
-<meta name="description" content="Deep Dig is an idle mining game for Android. Tap, dig, hire a crew and fill your own museum with 24 rare artifacts. No forced ads, ever.">
-<meta name="theme-color" content="#110c2b">
+<meta name="description" content="Deep Dig is an idle mining game for Android. Tap, dig, hire a crew and fill your own museum with 24 rare artifacts. No forced ads, ever. Try a mini dig in your browser.">
+<meta name="theme-color" content="#0e0a26">
 <meta property="og:title" content="Deep Dig: Idle Mine &amp; Museum">
 <meta property="og:description" content="Tap, dig and hire a crew. Unearth rare artifacts and fill your own museum.">
+<meta property="og:url" content="https://salfarlabs.github.io/deep-dig.html">
 <meta property="og:image" content="https://salfarlabs.github.io/assets/img/deep-dig-feature.jpg">
 <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/site.css">
@@ -17,62 +18,128 @@
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="./"><img src="assets/img/logo.svg" alt="" width="36" height="36">Salfar Labs</a>
-    <nav class="nav" aria-label="Main">
+    <a class="brand" href="./"><img src="assets/img/logo.svg" alt="" width="38" height="38">Salfar Labs</a>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+    <nav class="nav" id="nav" aria-label="Main">
       <a href="./#apps">Apps</a>
+      <a href="hue-stack.html">Hue Stack</a>
+      <a href="deep-dig.html" aria-current="page">Deep Dig</a>
       <a href="support.html">Support</a>
-      <a href="./#contact" class="hide-sm">Contact</a>
+      <a href="./#contact" class="nav-cta">Say hello</a>
     </nav>
   </div>
 </header>
 
 <main id="main">
   <section class="app-hero">
-    <div class="wrap">
-      <div class="app-head">
-        <img src="assets/img/deep-dig-icon.png" alt="Deep Dig icon" width="96" height="96">
-        <div>
-          <h1>Deep Dig</h1>
-          <p>Idle Mine &amp; Museum</p>
+    <div class="wrap app-hero-grid">
+      <div data-reveal>
+        <div class="app-head">
+          <img src="assets/img/deep-dig-icon.png" alt="Deep Dig icon" width="92" height="92">
+          <div><h1>Deep Dig</h1><p>Idle Mine &amp; Museum</p></div>
+        </div>
+        <div class="pills"><span class="pill">Idle</span><span class="pill">Simulation</span><span class="pill">Offline</span><span class="pill pill-gold pill-live">Coming soon to Google Play</span></div>
+        <p class="lead">Dig a mine that never stops. Tap the rock, break through, collect coins. Hire a crew who keep working while you're away, then come back to full carts and dig even deeper.</p>
+        <p class="muted">Have a go right here. This little web dig uses the game's real layers, artifacts and drop odds. The full game adds the crew, the museum, collapses and much more.</p>
+        <div class="btn-row">
+          <a class="btn btn-gold" href="#artifacts">See all 24 artifacts</a>
+          <a class="btn btn-ghost" href="#fair">Fair by design</a>
         </div>
       </div>
-      <div class="pills"><span class="pill">Idle</span><span class="pill">Simulation</span><span class="pill">Offline</span><span class="pill pill-gold">Coming soon to Google Play</span></div>
-      <p class="lead">Dig a mine that never stops. Tap the rock, break through, collect coins. Hire a crew of diggers, drills and machines who keep working while you're away, then come back to full carts and dig even deeper.</p>
-      <div class="banner" style="margin-top:30px"><img src="assets/img/deep-dig-feature.jpg" alt="Deep Dig: a mole miner in a hard hat, a pickaxe and a glowing diamond" width="1024" height="500"></div>
+      <div data-reveal="zoom" data-delay="120">
+        <div class="phone"><div class="phone-screen"><div data-dig></div></div></div>
+      </div>
     </div>
   </section>
 
-  <section style="padding-top:0">
+  <section style="padding-top:40px">
     <div class="wrap">
-      <h2>See it in action</h2>
-      <div class="shots" tabindex="0" aria-label="Screenshots, scroll sideways for more">
-        <figure><img src="assets/img/deep-dig-mine.jpg" alt="The mine: a pickaxe breaking rock, the crew working and the upgrades list" width="515" height="1000" loading="lazy"><figcaption>Tap. Break. Collect.</figcaption></figure>
-        <figure><img src="assets/img/deep-dig-discovery.jpg" alt="An artifact being revealed" width="515" height="1000" loading="lazy"><figcaption>Find 24 rare artifacts</figcaption></figure>
-        <figure><img src="assets/img/deep-dig-museum.jpg" alt="The museum with artifact shelves" width="515" height="1000" loading="lazy"><figcaption>Build your own museum</figcaption></figure>
-        <figure><img src="assets/img/deep-dig-welcome-back.jpg" alt="Welcome back screen showing coins earned while away" width="515" height="1000" loading="lazy"><figcaption>Come back to full carts</figcaption></figure>
-        <figure><img src="assets/img/deep-dig-shop.jpg" alt="The shop with four one-time purchases" width="515" height="1000" loading="lazy"><figcaption>No forced ads. Fair prices.</figcaption></figure>
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">See it in action</p>
+        <h2>From the real game</h2>
+      </div>
+      <div class="carousel" data-carousel data-reveal>
+        <div class="car-track" tabindex="0" aria-label="Screenshots, scroll sideways for more">
+          <figure><img src="assets/img/deep-dig-mine.jpg" alt="The mine: a pickaxe breaking rock, the crew working and the upgrades list" width="515" height="1000" loading="lazy"><figcaption>Tap. Break. Collect.</figcaption></figure>
+          <figure><img src="assets/img/deep-dig-discovery.jpg" alt="An artifact being revealed" width="515" height="1000" loading="lazy"><figcaption>Find 24 rare artifacts</figcaption></figure>
+          <figure><img src="assets/img/deep-dig-museum.jpg" alt="The museum with artifact shelves" width="515" height="1000" loading="lazy"><figcaption>Build your own museum</figcaption></figure>
+          <figure><img src="assets/img/deep-dig-welcome-back.jpg" alt="Welcome back screen showing coins earned while away" width="515" height="1000" loading="lazy"><figcaption>Come back to full carts</figcaption></figure>
+          <figure><img src="assets/img/deep-dig-shop.jpg" alt="The shop with four one-time purchases" width="515" height="1000" loading="lazy"><figcaption>No forced ads. Fair prices.</figcaption></figure>
+        </div>
+        <div class="car-nav"><button type="button" data-dir="-1" aria-label="Previous screenshot">←</button><button type="button" data-dir="1" aria-label="Next screenshot">→</button></div>
       </div>
     </div>
   </section>
 
   <section style="padding-top:0">
     <div class="wrap">
-      <h2>What you do</h2>
-      <ul class="features" style="margin-top:24px">
-        <li class="card"><span class="dot"></span><span>Tap or hold to break rock. Chain hits for combos and big critical swings.</span></li>
-        <li class="card"><span class="dot" style="--c:var(--teal)"></span><span>Always one clear goal on screen, with a coin reward when you finish it.</span></li>
-        <li class="card"><span class="dot" style="--c:var(--orange)"></span><span>Hire 8 kinds of crew, from the Rookie Digger to the Quake Engine.</span></li>
-        <li class="card"><span class="dot" style="--c:var(--red)"></span><span>Dig through 12 layers, from Topsoil down to the Magma Core.</span></li>
-        <li class="card"><span class="dot" style="--c:var(--blue)"></span><span>Find 24 artifacts in 3 sets. Every one makes your whole mine stronger, forever.</span></li>
-        <li class="card"><span class="dot" style="--c:var(--purple)"></span><span>Collapse the mine for fossils and start again, faster every time.</span></li>
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Meet the crew</p>
+        <h2>Eight ways to dig while you sleep</h2>
+        <p class="lead">Hire them once and they keep working, even when the game is closed.</p>
+      </div>
+      <div class="crew" tabindex="0" aria-label="Crew members, scroll sideways for more" data-reveal>
+        <div class="card crew-card"><img src="assets/img/dd/crew/c1_rookie.svg" alt="" width="110" height="110" loading="lazy"><span class="n">CREW 1</span><h3>Rookie Digger</h3><p>Keen, small, and always digging.</p></div>
+        <div class="card crew-card"><img src="assets/img/dd/crew/c2_jackhammer.svg" alt="" width="110" height="110" loading="lazy"><span class="n">CREW 2</span><h3>Jackhammer Crew</h3><p>Loud. Very loud. Very effective.</p></div>
+        <div class="card crew-card"><img src="assets/img/dd/crew/c3_drill_rig.svg" alt="" width="110" height="110" loading="lazy"><span class="n">CREW 3</span><h3>Drill Rig</h3><p>Spins all night without complaint.</p></div>
+        <div class="card crew-card"><img src="assets/img/dd/crew/c4_blast_team.svg" alt="" width="110" height="110" loading="lazy"><span class="n">CREW 4</span><h3>Blast Team</h3><p>Fire in the hole!</p></div>
+        <div class="card crew-card"><img src="assets/img/dd/crew/c5_bore_machine.svg" alt="" width="110" height="110" loading="lazy"><span class="n">CREW 5</span><h3>Bore Machine</h3><p>Chews rock like biscuits.</p></div>
+        <div class="card crew-card"><img src="assets/img/dd/crew/c6_tunnel_titan.svg" alt="" width="110" height="110" loading="lazy"><span class="n">CREW 6</span><h3>Tunnel Titan</h3><p>A walking mountain with a work ethic.</p></div>
+        <div class="card crew-card"><img src="assets/img/dd/crew/c7_laser_borer.svg" alt="" width="110" height="110" loading="lazy"><span class="n">CREW 7</span><h3>Laser Borer</h3><p>Melts a path straight down.</p></div>
+        <div class="card crew-card"><img src="assets/img/dd/crew/c8_quake_engine.svg" alt="" width="110" height="110" loading="lazy"><span class="n">CREW 8</span><h3>Quake Engine</h3><p>Asks the planet to move aside.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="artifacts" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">The museum</p>
+        <h2>24 artifacts, 3 sets</h2>
+        <p class="lead">Every artifact makes your whole mine stronger, forever. Tap one to read its label.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter by set" data-reveal>
+        <button type="button" data-set="all" aria-pressed="true">All</button>
+        <button type="button" data-set="0" aria-pressed="false">Miner's Past</button>
+        <button type="button" data-set="1" aria-pressed="false">Lost Kingdom</button>
+        <button type="button" data-set="2" aria-pressed="false">Deep Things</button>
+      </div>
+      <div class="legend" data-reveal>
+        <span style="--rc:var(--common)"><i></i>Common</span>
+        <span style="--rc:var(--rare)"><i></i>Rare</span>
+        <span style="--rc:var(--epic)"><i></i>Epic</span>
+        <span style="--rc:var(--legendary)"><i></i>Legendary</span>
+      </div>
+      <div class="artifacts" id="artifact-grid" data-reveal></div>
+      <div class="card artifact-detail" id="artifact-detail" aria-live="polite" data-reveal>
+        <img src="assets/img/dd/artifacts/a16_deep_crown.svg" alt="" width="100" height="100">
+        <div><div class="r" style="--rc:var(--legendary)">Legendary · Lost Kingdom</div><h3>Crown of the Deep King</h3><p>“Heavy is the head, deep is the throne.”</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">What you do</p>
+        <h2>Simple to start, deep to master</h2>
+      </div>
+      <ul class="features">
+        <li class="card" data-reveal><span class="dot"></span><span>Tap or hold to break rock. Chain hits for combos and big critical swings.</span></li>
+        <li class="card" data-reveal data-delay="60"><span class="dot" style="--c:var(--teal)"></span><span>Always one clear goal on screen, with a coin reward when you finish it.</span></li>
+        <li class="card" data-reveal data-delay="120"><span class="dot" style="--c:var(--orange)"></span><span>Hire 8 kinds of crew, from the Rookie Digger to the Quake Engine.</span></li>
+        <li class="card" data-reveal><span class="dot" style="--c:var(--red)"></span><span>Dig through 12 layers, from Topsoil down to the Magma Core.</span></li>
+        <li class="card" data-reveal data-delay="60"><span class="dot" style="--c:var(--blue)"></span><span>Fill each set to open its Shelf, Wing and Hall bonuses in your museum.</span></li>
+        <li class="card" data-reveal data-delay="120"><span class="dot" style="--c:var(--purple)"></span><span>Collapse the mine for fossils and start again, faster every time.</span></li>
       </ul>
     </div>
   </section>
 
-  <section style="padding-top:0">
+  <section id="fair" style="padding-top:0">
     <div class="narrow">
-      <div class="card honest">
-        <h2 style="font-size:1.6rem">Fair by design</h2>
+      <div class="card honest" data-reveal>
+        <p class="eyebrow">Fair by design</p>
+        <h2 style="font-size:1.8rem">Before you install</h2>
         <dl>
           <dt>Ads</dt><dd>No forced ads, ever. Rewarded video ads only play when you tap to get a boost. Served by Google AdMob.</dd>
           <dt>Purchases</dt><dd>Four simple one-time purchases with real prices. No gems, no loot boxes, no subscriptions. Handled by Google Play; we never see your payment details.</dd>
@@ -90,8 +157,8 @@
 <footer class="site-footer">
   <div class="wrap">
     <div>
-      <strong class="display" style="color:var(--text)">Salfar Labs</strong><br>
-      © 2026 Salfar Labs. This site uses no cookies, analytics or trackers.
+      <strong class="display" style="color:var(--text);font-size:1.15rem">Salfar Labs</strong><br>
+      © <span id="year">2026</span> Salfar Labs. This site uses no cookies, analytics or trackers.
     </div>
     <nav aria-label="Footer">
       <a href="./">Home</a>
@@ -102,5 +169,47 @@
     </nav>
   </div>
 </footer>
+
+<script src="assets/js/site.js"></script>
+<script src="assets/js/artifacts.js"></script>
+<script src="assets/js/dig.js"></script>
+<script>
+// Artifact wall: built from the game's own artifact list.
+(function () {
+  var grid = document.getElementById("artifact-grid"), detail = document.getElementById("artifact-detail");
+  if (!grid || !window.DD_ARTIFACTS) return;
+  var R = { common: ["Common", "#7c8db5"], rare: ["Rare", "#3fa9ff"], epic: ["Epic", "#b45cff"], legendary: ["Legendary", "#ffb52e"] };
+  var GLOW = { common: "rgba(124,141,181,.35)", rare: "rgba(63,169,255,.4)", epic: "rgba(180,92,255,.45)", legendary: "rgba(255,181,46,.5)" };
+  var buttons = [];
+  function show(a, btn) {
+    buttons.forEach(function (b) { b.setAttribute("aria-pressed", b === btn ? "true" : "false"); });
+    detail.innerHTML = "";
+    var img = document.createElement("img"); img.src = "assets/img/dd/artifacts/" + a.file; img.alt = ""; img.width = img.height = 100;
+    var box = document.createElement("div");
+    var r = document.createElement("div"); r.className = "r"; r.style.setProperty("--rc", R[a.rarity][1]);
+    r.textContent = R[a.rarity][0] + " · " + DD_SETS[a.set];
+    var h = document.createElement("h3"); h.textContent = a.name;
+    var p = document.createElement("p"); p.textContent = "“" + a.lore + "”";
+    box.append(r, h, p); detail.append(img, box);
+  }
+  DD_ARTIFACTS.forEach(function (a) {
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "artifact"; b.dataset.set = a.set;
+    b.style.setProperty("--rc", R[a.rarity][1]); b.style.setProperty("--rg", GLOW[a.rarity]);
+    b.setAttribute("aria-pressed", "false");
+    b.setAttribute("aria-label", a.name + ", " + R[a.rarity][0]);
+    var img = document.createElement("img"); img.src = "assets/img/dd/artifacts/" + a.file; img.alt = ""; img.loading = "lazy"; img.width = img.height = 96;
+    b.appendChild(img);
+    b.addEventListener("click", function () { show(a, b); });
+    grid.appendChild(b); buttons.push(b);
+  });
+  document.querySelectorAll(".filters button").forEach(function (f) {
+    f.addEventListener("click", function () {
+      document.querySelectorAll(".filters button").forEach(function (o) { o.setAttribute("aria-pressed", o === f ? "true" : "false"); });
+      buttons.forEach(function (b) { b.hidden = f.dataset.set !== "all" && b.dataset.set !== f.dataset.set; });
+    });
+  });
+})();
+</script>
 </body>
 </html>

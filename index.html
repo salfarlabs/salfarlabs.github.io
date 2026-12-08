@@ -4,11 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Salfar Labs · Small, fair games for Android</title>
-<meta name="description" content="Salfar Labs is a two-person studio making calm, fair games and apps for Android: Hue Stack and Deep Dig, with more on the way.">
-<meta name="theme-color" content="#110c2b">
-<meta property="og:title" content="Salfar Labs">
-<meta property="og:description" content="Small, fair games for Android, made by two friends.">
+<meta name="description" content="Salfar Labs is a two-person studio making calm, fair games for Android. Play mini versions of Hue Stack and Deep Dig right in your browser.">
+<meta name="theme-color" content="#0e0a26">
+<meta property="og:title" content="Salfar Labs · Small, fair games for Android">
+<meta property="og:description" content="Two friends making calm, honest games. Play mini versions right in your browser.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://salfarlabs.github.io/">
 <meta property="og:image" content="https://salfarlabs.github.io/assets/img/deep-dig-feature.jpg">
 <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/site.css">
@@ -18,104 +19,134 @@
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="./"><img src="assets/img/logo.svg" alt="" width="36" height="36">Salfar Labs</a>
-    <nav class="nav" aria-label="Main">
+    <a class="brand" href="./"><img src="assets/img/logo.svg" alt="" width="38" height="38">Salfar Labs</a>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#play">Play</a>
       <a href="#apps">Apps</a>
-      <a href="#how" class="hide-sm">How we work</a>
+      <a href="#how">How we work</a>
       <a href="support.html">Support</a>
-      <a href="#contact" class="hide-sm">Contact</a>
+      <a href="#contact" class="nav-cta">Say hello</a>
     </nav>
   </div>
 </header>
 
 <main id="main">
 
-  <section class="hero">
-    <div class="balls" aria-hidden="true">
-      <span class="ball" style="--c:#ff4d5e;width:74px;height:74px;right:8%;top:16%;animation-delay:-1s"></span>
-      <span class="ball" style="--c:#ffb703;width:46px;height:46px;right:22%;top:9%;animation-delay:-4s"></span>
-      <span class="ball" style="--c:#3a6ff8;width:96px;height:96px;right:15%;top:46%;animation-delay:-2s"></span>
-      <span class="ball" style="--c:#7be35a;width:38px;height:38px;right:4%;top:62%;animation-delay:-6s"></span>
-      <span class="ball" style="--c:#f15bb5;width:56px;height:56px;right:30%;top:70%;animation-delay:-3s"></span>
-      <span class="ball" style="--c:#2ec4b6;width:30px;height:30px;right:34%;top:34%;animation-delay:-5s"></span>
-    </div>
+  <section class="hero" aria-label="Introduction">
+    <canvas id="hero-canvas" aria-hidden="true"></canvas>
     <div class="wrap">
-      <p class="eyebrow">An indie studio for Android</p>
-      <h1>Small games,<br><span class="hl">made fairly.</span></h1>
-      <p class="lead">We're Salfar Labs, two friends making calm, honest games and apps for Android. Quick to pick up, nice to come back to, and no tricks to keep you paying.</p>
-      <div class="btn-row">
-        <a class="btn btn-gold" href="#apps">See our apps</a>
-        <a class="btn btn-ghost" href="#how">How we make them</a>
+      <div class="hero-copy">
+        <p class="eyebrow">Indie studio · Android</p>
+        <h1><span class="sr-only">Small games, made fairly.</span><span aria-hidden="true">Small <span class="rotator"><span class="on">puzzles</span><span>idle games</span><span>brain teasers</span></span>,<br><span class="hl">made fairly.</span></span></h1>
+        <p class="lead">We're Salfar Labs, two friends making calm, honest games for Android. Quick to pick up, nice to come back to, and no tricks to keep you paying.</p>
+        <div class="btn-row">
+          <a class="btn btn-gold" href="#play">Play a mini game</a>
+          <a class="btn btn-ghost" href="#apps">See our apps</a>
+        </div>
+        <p class="hero-hint"><span class="tap" aria-hidden="true"></span>Tap or click up here to drop more balls</p>
       </div>
     </div>
   </section>
 
-  <section id="apps" style="padding-top:24px">
-    <div class="wrap">
-      <p class="eyebrow">Our apps</p>
-      <h2>Games we've made</h2>
-      <p class="lead" style="margin-bottom:36px">Both games are finishing testing and coming to Google Play soon.</p>
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>No loot boxes</span><span>No fake timers</span><span>Plays offline</span><span>No accounts</span><span>Progress stays on your phone</span><span>Made by two people</span>
+      <span>No loot boxes</span><span>No fake timers</span><span>Plays offline</span><span>No accounts</span><span>Progress stays on your phone</span><span>Made by two people</span>
+    </div>
+  </div>
 
+  <section id="play">
+    <div class="wrap">
+      <div class="section-head center" data-reveal>
+        <p class="eyebrow">Play right here</p>
+        <h2>Try before it's even out</h2>
+        <p class="lead center">Two tiny web versions of our games. No download, nothing to sign up for.</p>
+      </div>
+      <div class="play-grid">
+        <div class="play-item" data-reveal>
+          <div class="phone"><div class="phone-screen"><div data-sort></div></div></div>
+          <h3>Hue Stack</h3>
+          <p>Pour colours between vials until each one holds a single colour. <a href="hue-stack.html">More about Hue Stack</a></p>
+        </div>
+        <div class="play-item" data-reveal data-delay="120">
+          <div class="phone"><div class="phone-screen"><div data-dig></div></div></div>
+          <h3>Deep Dig</h3>
+          <p>Tap the rock, dig through the game's real layers and find its real artifacts. <a href="deep-dig.html">More about Deep Dig</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="apps" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Our apps</p>
+        <h2>Games we've made</h2>
+        <p class="lead">Both are in final testing and coming to Google Play soon.</p>
+      </div>
       <div class="grid grid-2">
-        <article class="card app-card">
-          <img class="cover" src="assets/img/hue-stack-feature.jpg" alt="Hue Stack: glass vials filled with coloured balls" width="1024" height="500" loading="lazy">
+        <article class="card app-card" data-reveal data-tilt>
+          <div class="cover-wrap"><img class="cover" src="assets/img/hue-stack-feature.jpg" alt="Hue Stack: glass vials filled with coloured balls" width="1024" height="500" loading="lazy"></div>
           <div class="body">
-            <img class="icon" src="assets/img/hue-stack-icon.png" alt="" width="84" height="84" loading="lazy">
+            <img class="icon" src="assets/img/hue-stack-icon.png" alt="" width="88" height="88" loading="lazy">
             <h3>Hue Stack: Color Sort Puzzle</h3>
             <p class="muted">A calm colour-sorting puzzle. Pour, stack and sort coloured balls until every vial holds one colour. No timers, unlimited undo.</p>
-            <div class="pills"><span class="pill">Puzzle</span><span class="pill">Offline</span><span class="pill pill-gold">Coming soon</span></div>
+            <div class="pills"><span class="pill">Puzzle</span><span class="pill">Offline</span><span class="pill pill-gold pill-live">Coming soon</span></div>
             <div class="actions">
-              <a class="btn btn-gold" href="hue-stack.html">Try a mini level</a>
-              <a class="small" href="hue-stack-privacy.html">Privacy policy</a>
+              <a class="btn btn-gold" href="hue-stack.html">Explore Hue Stack</a>
+              <a href="hue-stack-privacy.html">Privacy policy</a>
             </div>
           </div>
         </article>
-
-        <article class="card app-card">
-          <img class="cover" src="assets/img/deep-dig-feature.jpg" alt="Deep Dig: a mole miner, a pickaxe and a glowing diamond" width="1024" height="500" loading="lazy">
+        <article class="card app-card" data-reveal data-delay="120" data-tilt>
+          <div class="cover-wrap"><img class="cover" src="assets/img/deep-dig-feature.jpg" alt="Deep Dig: a mole miner, a pickaxe and a glowing diamond" width="1024" height="500" loading="lazy"></div>
           <div class="body">
-            <img class="icon" src="assets/img/deep-dig-icon.png" alt="" width="84" height="84" loading="lazy">
+            <img class="icon" src="assets/img/deep-dig-icon.png" alt="" width="88" height="88" loading="lazy">
             <h3>Deep Dig: Idle Mine &amp; Museum</h3>
             <p class="muted">Tap, dig and hire a crew that keeps working while you're away. Unearth 24 rare artifacts and fill your own museum.</p>
-            <div class="pills"><span class="pill">Idle</span><span class="pill">No forced ads</span><span class="pill pill-gold">Coming soon</span></div>
+            <div class="pills"><span class="pill">Idle</span><span class="pill">No forced ads</span><span class="pill pill-gold pill-live">Coming soon</span></div>
             <div class="actions">
-              <a class="btn btn-gold" href="deep-dig.html">Take a look</a>
-              <a class="small" href="deep-dig-privacy.html">Privacy policy</a>
+              <a class="btn btn-gold" href="deep-dig.html">Explore Deep Dig</a>
+              <a href="deep-dig-privacy.html">Privacy policy</a>
             </div>
           </div>
         </article>
       </div>
 
-      <div class="soon-card" style="margin-top:24px">
-        <div class="mark" aria-hidden="true">✦</div>
-        <h3 style="color:var(--text)">More on the way</h3>
-        <p style="max-width:34em;margin:0">We're working on new games and small utility apps. They'll show up here first.</p>
+      <div class="stats" style="margin-top:28px">
+        <div class="card stat" data-reveal><strong data-count="150">150</strong><span>Hue Stack levels checked solvable by our tests</span></div>
+        <div class="card stat" data-reveal data-delay="80"><strong data-count="12">12</strong><span>colours at Hue Stack's hardest</span></div>
+        <div class="card stat" data-reveal data-delay="160"><strong data-count="24">24</strong><span>artifacts to find in Deep Dig</span></div>
+        <div class="card stat" data-reveal data-delay="240"><strong data-count="12">12</strong><span>layers from Topsoil to Magma Core</span></div>
       </div>
     </div>
   </section>
 
   <section id="how">
     <div class="wrap">
-      <p class="eyebrow">How we work</p>
-      <h2>Fair by design</h2>
-      <p class="lead" style="margin-bottom:36px">These are the rules we build our games by.</p>
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">How we work</p>
+        <h2>Fair by design</h2>
+        <p class="lead">The rules we build every game by. If a game breaks one, tell us.</p>
+      </div>
       <div class="grid grid-3">
-        <div class="card value">
+        <div class="card value" data-reveal style="--glow:rgba(255,77,94,.3)">
           <div class="ico" aria-hidden="true">🎲</div>
           <h3>No loot boxes, no fake timers</h3>
           <p>No paid gambling and no countdowns that try to sell your own time back to you.</p>
         </div>
-        <div class="card value">
+        <div class="card value" data-reveal data-delay="80" style="--glow:rgba(46,196,182,.3)">
           <div class="ico" aria-hidden="true">📱</div>
           <h3>Your progress stays on your phone</h3>
           <p>No accounts and no sign-in. Your saves live on your device, not on our servers.</p>
         </div>
-        <div class="card value">
+        <div class="card value" data-reveal data-delay="160" style="--glow:rgba(58,111,248,.32)">
           <div class="ico" aria-hidden="true">✈️</div>
           <h3>Plays offline</h3>
           <p>Our games work on a plane, on the underground, or anywhere your signal drops.</p>
         </div>
-        <div class="card value">
+        <div class="card value" data-reveal data-delay="240" style="--glow:rgba(255,183,3,.3)">
           <div class="ico" aria-hidden="true">🔎</div>
           <h3>Straight about ads</h3>
           <p>Each app's page says exactly which ads it shows and when, before you install it.</p>
@@ -124,15 +155,32 @@
     </div>
   </section>
 
+  <section id="next" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">On the workbench</p>
+        <h2>More on the way</h2>
+        <p class="lead">We're working on new games and small, useful apps. They'll show up here first.</p>
+      </div>
+      <div class="bench">
+        <div class="bench-item" data-reveal style="--a:#f15bb5;--b:#9b5de5"><div class="ph"></div><h3>Next game</h3><p>In the sketchbook. Same rules: fair, calm and offline-friendly.</p></div>
+        <div class="bench-item" data-reveal data-delay="100" style="--a:#2ec4b6;--b:#3a6ff8"><div class="ph"></div><h3>Small utility apps</h3><p>Simple tools that do one job well, without the clutter.</p></div>
+        <div class="bench-item" data-reveal data-delay="200" style="--a:#ffb703;--b:#ff4d5e"><div class="ph"></div><h3>Want to hear first?</h3><p><a href="mailto:salmanahmadgz@gmail.com?subject=Tell%20me%20about%20new%20Salfar%20Labs%20apps">Email us</a> and we'll write when something launches. That's the whole mailing list.</p></div>
+      </div>
+    </div>
+  </section>
+
   <section id="about" style="padding-top:0">
     <div class="wrap">
-      <div class="card" style="padding:clamp(28px,5vw,48px)">
-        <p class="eyebrow">Who we are</p>
-        <h2>Two friends, one studio</h2>
-        <p class="lead" style="margin:0">Salfar Labs is Farrukh and Salman. We design, build and test every app ourselves, and it's us who answer your emails.</p>
-        <div class="team">
-          <div class="person card"><div class="avatar" style="background:var(--gold)">F</div><div><strong>Farrukh</strong><span>Co-founder</span></div></div>
-          <div class="person card"><div class="avatar" style="background:var(--teal)">S</div><div><strong>Salman</strong><span>Co-founder</span></div></div>
+      <div class="card team-card" data-reveal>
+        <div>
+          <p class="eyebrow">Who we are</p>
+          <h2>Two friends, one studio</h2>
+          <p class="lead" style="margin:0">Salfar Labs is Salman and Farrukh. We design, build and test every app ourselves, and it's us who answer your emails.</p>
+        </div>
+        <div class="people">
+          <div class="person"><div class="avatar" style="background:var(--teal)">S</div><div><strong>Salman</strong><span>Co-founder</span></div></div>
+          <div class="person"><div class="avatar" style="background:var(--gold)">F</div><div><strong>Farrukh</strong><span>Co-founder</span></div></div>
         </div>
       </div>
     </div>
@@ -140,9 +188,9 @@
 
   <section id="contact" style="padding-top:0">
     <div class="narrow">
-      <div class="card contact-band">
+      <div class="card contact-band" data-reveal="zoom">
         <h2>Say hello</h2>
-        <p class="muted">Found a bug, have an idea, or a question about your data? Write to us.</p>
+        <p class="lead center">Found a bug, have an idea, or a question about your data? Write to us.</p>
         <a class="btn btn-gold" href="mailto:salmanahmadgz@gmail.com">salmanahmadgz@gmail.com</a>
       </div>
     </div>
@@ -153,8 +201,8 @@
 <footer class="site-footer">
   <div class="wrap">
     <div>
-      <strong class="display" style="color:var(--text)">Salfar Labs</strong><br>
-      © 2026 Salfar Labs. This site uses no cookies, analytics or trackers.
+      <strong class="display" style="color:var(--text);font-size:1.15rem">Salfar Labs</strong><br>
+      © <span id="year">2026</span> Salfar Labs. This site uses no cookies, analytics or trackers.
     </div>
     <nav aria-label="Footer">
       <a href="hue-stack.html">Hue Stack</a>
@@ -165,5 +213,10 @@
     </nav>
   </div>
 </footer>
+
+<script src="assets/js/site.js"></script>
+<script src="assets/js/sort.js"></script>
+<script src="assets/js/artifacts.js"></script>
+<script src="assets/js/dig.js"></script>
 </body>
 </html>
