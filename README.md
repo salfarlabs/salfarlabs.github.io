@@ -1,7 +1,7 @@
 # Salfar Labs site
 
 Public pages for our apps, served by GitHub Pages from `main` (root folder):
-https://farrukhtahir5.github.io/salfarlabs/
+https://salfarlabs.github.io/
 
 Plain HTML and CSS, no build step. Edit a file, push to `main`, and the site updates in about a minute.
 
