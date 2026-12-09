@@ -10,8 +10,8 @@ Plain HTML and CSS, no build step. Edit a file, push to `main`, and the site upd
 | File | What it is |
 |---|---|
 | `index.html` | Home page: studio, apps, how we work, contact. |
-| `hue-stack.html`, `deep-dig.html` | One page per app. Hue Stack's has a small playable level. |
-| `hue-stack-privacy.html`, `deep-dig-privacy.html` | Privacy policies. **Do not rename or move**: these addresses are in Play Console. |
+| `hue-stack.html`, `deep-dig.html`, `galla.html` | One page per app. Hue Stack's has a small playable level. |
+| `hue-stack-privacy.html`, `deep-dig-privacy.html`, `galla-privacy.html` | Privacy policies. **Do not rename or move**: these addresses are in Play Console. |
 | `support.html` | FAQ and contact. |
 | `404.html` | Shown for missing pages. |
 | `assets/site.css` | All shared styles. |
@@ -29,5 +29,5 @@ Plain HTML and CSS, no build step. Edit a file, push to `main`, and the site upd
 
 1. Copy `deep-dig.html` to `<app-name>.html` and change the text and images.
 2. Add `<app-name>-privacy.html` (copy from the app repo's `store/privacy-policy.html`, wrapped like the existing policy pages).
-3. Add a card for it in the `#apps` section of `index.html` and a link in the footers.
+3. Add a card for it in the `#apps` section of `index.html`, a link in every page's header nav and in the footers, and its policy on `support.html`.
 4. Put images in `assets/img/` as `<app-name>-icon.png` (256 px) and `<app-name>-feature.jpg`.
