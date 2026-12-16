@@ -18,6 +18,7 @@
 | Hue Stack: Color Sort Puzzle | [hue-stack.html](https://salfarlabs.github.io/hue-stack.html) | [hue-stack-privacy.html](https://salfarlabs.github.io/hue-stack-privacy.html) |
 | Deep Dig: Idle Mining Tycoon | [deep-dig.html](https://salfarlabs.github.io/deep-dig.html) | [deep-dig-privacy.html](https://salfarlabs.github.io/deep-dig-privacy.html) |
 | Galla: Money & Expense Tracker | [galla.html](https://salfarlabs.github.io/galla.html) | [galla-privacy.html](https://salfarlabs.github.io/galla-privacy.html) |
+| Bluff Club: Card Game | [bluff-club.html](https://salfarlabs.github.io/bluff-club.html) | [bluff-club-privacy.html](https://salfarlabs.github.io/bluff-club-privacy.html) |
 
 Plus a home page with a playable mini game, a support page with FAQs for each
 app, and a 404 page.
@@ -47,7 +48,7 @@ before pushing; most visitors come from the Play Store on Android.
 | Path | What it is |
 |---|---|
 | `index.html` | Home page: studio, apps, how we work, contact. |
-| `hue-stack.html`, `deep-dig.html`, `galla.html` | One page per app. Hue Stack's has a small playable level. |
+| `hue-stack.html`, `deep-dig.html`, `galla.html`, `bluff-club.html` | One page per app. Hue Stack's has a small playable level. |
 | `*-privacy.html` | Privacy policies. **Never rename or move these**: their URLs are given to Google Play. |
 | `support.html` | FAQ and contact. |
 | `404.html` | Shown for missing pages. |
