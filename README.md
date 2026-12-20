@@ -19,6 +19,9 @@
 | Deep Dig: Idle Mining Tycoon | [deep-dig.html](https://salfarlabs.github.io/deep-dig.html) | [deep-dig-privacy.html](https://salfarlabs.github.io/deep-dig-privacy.html) |
 | Galla: Money & Expense Tracker | [galla.html](https://salfarlabs.github.io/galla.html) | [galla-privacy.html](https://salfarlabs.github.io/galla-privacy.html) |
 | Bluff Club: Card Game | [bluff-club.html](https://salfarlabs.github.io/bluff-club.html) | [bluff-club-privacy.html](https://salfarlabs.github.io/bluff-club-privacy.html) |
+| Bramble Bay: Farm & Trade Town | [bramble-bay.html](https://salfarlabs.github.io/bramble-bay.html) | [bramble-bay-privacy.html](https://salfarlabs.github.io/bramble-bay-privacy.html) |
+| Grid Burst: Block Puzzle | [grid-burst.html](https://salfarlabs.github.io/grid-burst.html) | [grid-burst-privacy.html](https://salfarlabs.github.io/grid-burst-privacy.html) |
+| Twist Sort: Nut & Bolt Puzzle | [twist-sort.html](https://salfarlabs.github.io/twist-sort.html) | [twist-sort-privacy.html](https://salfarlabs.github.io/twist-sort-privacy.html) |
 
 Plus a home page with a playable mini game, a support page with FAQs for each
 app, and a 404 page.
@@ -48,7 +51,7 @@ before pushing; most visitors come from the Play Store on Android.
 | Path | What it is |
 |---|---|
 | `index.html` | Home page: studio, apps, how we work, contact. |
-| `hue-stack.html`, `deep-dig.html`, `galla.html`, `bluff-club.html` | One page per app. Hue Stack's has a small playable level. |
+| `hue-stack.html`, `deep-dig.html`, `galla.html`, `bluff-club.html`, `bramble-bay.html`, `grid-burst.html`, `twist-sort.html` | One page per app. Hue Stack's has a small playable level. |
 | `*-privacy.html` | Privacy policies. **Never rename or move these**: their URLs are given to Google Play. |
 | `support.html` | FAQ and contact. |
 | `404.html` | Shown for missing pages. |
@@ -74,8 +77,8 @@ before pushing; most visitors come from the Play Store on Android.
 1. Copy `deep-dig.html` to `<app-name>.html` and change the text and images.
 2. Add `<app-name>-privacy.html`: copy the app repo's `store/privacy-policy.html`
    into the same wrapper the other policy pages use.
-3. Add a card in the `#apps` section of `index.html`, a link in every page's
-   header nav and footer, and the app's FAQ and policy on `support.html`.
+3. Add a card in the `#apps` section of `index.html`, a link in the Apps
+   dropdown (`.nav-drop-menu`) and the footer of every page, and the app's FAQ and policy on `support.html`.
 4. Put images in `assets/img/` as `<app-name>-icon.png` (256 px),
    `<app-name>-feature.jpg` and `<app-name>-<screen>.jpg` for screenshots.
 5. Add the app to the table at the top of this README.

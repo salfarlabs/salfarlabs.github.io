@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Salfar Labs · Small, fair games for Android</title>
-<meta name="description" content="Salfar Labs is a two-person studio making calm, fair games and simple, private apps for Android. Play mini versions of Hue Stack and Deep Dig right in your browser, and meet Galla, our offline money tracker, and Bluff Club, our card game.">
+<meta name="description" content="Salfar Labs is a two-person studio making calm, fair games and simple, private apps for Android. Play mini versions of Hue Stack and Deep Dig right in your browser, and meet Galla, our offline money tracker, plus Bluff Club, Bramble Bay, Grid Burst and Twist Sort, our newest games.">
 <meta name="theme-color" content="#0e0a26">
 <meta property="og:title" content="Salfar Labs · Small, fair games for Android">
 <meta property="og:description" content="Two friends making calm, honest games. Play mini versions right in your browser.">
@@ -22,11 +22,20 @@
     <a class="brand" href="./"><img src="assets/img/logo.svg" alt="" width="38" height="38">Salfar Labs</a>
     <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span></button>
     <nav class="nav" id="nav" aria-label="Main">
-      <a href="#play">Play</a>
-      <a href="#apps">Apps</a>
-      <a href="#how">How we work</a>
+      <div class="nav-drop">
+        <a href="./#apps" class="nav-drop-btn">Apps</a>
+        <div class="nav-drop-menu">
+          <a href="hue-stack.html">Hue Stack</a>
+          <a href="deep-dig.html">Deep Dig</a>
+          <a href="galla.html">Galla</a>
+          <a href="bluff-club.html">Bluff Club</a>
+          <a href="bramble-bay.html">Bramble Bay</a>
+          <a href="grid-burst.html">Grid Burst</a>
+          <a href="twist-sort.html">Twist Sort</a>
+        </div>
+      </div>
       <a href="support.html">Support</a>
-      <a href="#contact" class="nav-cta">Say hello</a>
+      <a href="./#contact" class="nav-cta">Say hello</a>
     </nav>
   </div>
 </header>
@@ -83,7 +92,7 @@
       <div class="section-head" data-reveal>
         <p class="eyebrow">Our apps</p>
         <h2>What we've made</h2>
-        <p class="lead">Three games and a money app. Hue Stack, Deep Dig and Galla are in final testing for Google Play, and Bluff Club is next.</p>
+        <p class="lead">Six games and a money app. Hue Stack, Deep Dig and Galla are in final testing for Google Play. Bluff Club, Bramble Bay, Grid Burst and Twist Sort are on the way.</p>
       </div>
       <div class="grid grid-2">
         <article class="card app-card" data-reveal data-tilt>
@@ -135,6 +144,45 @@
             <div class="actions">
               <a class="btn btn-gold" href="bluff-club.html">Explore Bluff Club</a>
               <a href="bluff-club-privacy.html">Privacy policy</a>
+            </div>
+          </div>
+        </article>
+        <article class="card app-card" data-reveal data-tilt>
+          <div class="cover-wrap"><img class="cover" src="assets/img/bramble-bay-feature.jpg" alt="Bramble Bay: a farm and trade town by the sea" width="1024" height="500" loading="lazy"></div>
+          <div class="body">
+            <img class="icon" src="assets/img/bramble-bay-icon.png" alt="" width="88" height="88" loading="lazy">
+            <h3>Bramble Bay: Farm &amp; Trade Town</h3>
+            <p class="muted">Grow crops, run workshops and load the boat in the harbour. Everything is earned by playing, and nothing is for sale.</p>
+            <div class="pills"><span class="pill">Simulation</span><span class="pill">Offline</span><span class="pill pill-gold pill-live">In development</span></div>
+            <div class="actions">
+              <a class="btn btn-gold" href="bramble-bay.html">Explore Bramble Bay</a>
+              <a href="bramble-bay-privacy.html">Privacy policy</a>
+            </div>
+          </div>
+        </article>
+        <article class="card app-card" data-reveal data-delay="120" data-tilt>
+          <div class="cover-wrap"><img class="cover" src="assets/img/grid-burst-feature.jpg" alt="Grid Burst: fit the blocks, clear the lines" width="1024" height="500" loading="lazy"></div>
+          <div class="body">
+            <img class="icon" src="assets/img/grid-burst-icon.png" alt="" width="88" height="88" loading="lazy">
+            <h3>Grid Burst: Block Puzzle</h3>
+            <p class="muted">Fit blocks on an 8 x 8 grid, clear lines and save the Burst for when nothing fits. Race your own best round.</p>
+            <div class="pills"><span class="pill">Puzzle</span><span class="pill">Offline</span><span class="pill pill-gold pill-live">In development</span></div>
+            <div class="actions">
+              <a class="btn btn-gold" href="grid-burst.html">Explore Grid Burst</a>
+              <a href="grid-burst-privacy.html">Privacy policy</a>
+            </div>
+          </div>
+        </article>
+        <article class="card app-card" data-reveal data-delay="240" data-tilt>
+          <div class="cover-wrap"><img class="cover" src="assets/img/twist-sort-feature.jpg" alt="Twist Sort: unscrew, sort and cap every bolt" width="1024" height="500" loading="lazy"></div>
+          <div class="body">
+            <img class="icon" src="assets/img/twist-sort-icon.png" alt="" width="88" height="88" loading="lazy">
+            <h3>Twist Sort: Nut &amp; Bolt Puzzle</h3>
+            <p class="muted">Unscrew the nuts, sort them by colour and cap every bolt. Every level is checked so it can always be solved.</p>
+            <div class="pills"><span class="pill">Puzzle</span><span class="pill">Offline</span><span class="pill pill-gold pill-live">In development</span></div>
+            <div class="actions">
+              <a class="btn btn-gold" href="twist-sort.html">Explore Twist Sort</a>
+              <a href="twist-sort-privacy.html">Privacy policy</a>
             </div>
           </div>
         </article>
@@ -235,11 +283,17 @@
       <a href="deep-dig.html">Deep Dig</a>
       <a href="galla.html">Galla</a>
       <a href="bluff-club.html">Bluff Club</a>
+      <a href="bramble-bay.html">Bramble Bay</a>
+      <a href="grid-burst.html">Grid Burst</a>
+      <a href="twist-sort.html">Twist Sort</a>
       <a href="support.html">Support</a>
       <a href="hue-stack-privacy.html">Hue Stack privacy</a>
       <a href="deep-dig-privacy.html">Deep Dig privacy</a>
       <a href="galla-privacy.html">Galla privacy</a>
       <a href="bluff-club-privacy.html">Bluff Club privacy</a>
+      <a href="bramble-bay-privacy.html">Bramble Bay privacy</a>
+      <a href="grid-burst-privacy.html">Grid Burst privacy</a>
+      <a href="twist-sort-privacy.html">Twist Sort privacy</a>
     </nav>
   </div>
 </footer>
